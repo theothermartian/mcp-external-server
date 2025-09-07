@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/bin/python3.11 -m pip install:*)",
+      "Bash(/opt/homebrew/bin/python3.11:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

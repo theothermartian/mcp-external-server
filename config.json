@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "external-endpoint-server": {
+      "command": "/opt/homebrew/bin/python3.11",
+      "args": ["server.py"],
+      "cwd": "/Users/thereisnocake/mcp-external-server"
+    },
+    "get_set_server": {
+      "command": "/opt/homebrew/bin/python3.11",
+      "args": ["server.py --http"],
+      "cwd": "/Users/thereisnocake/mcp-external-server"
+    }
+  }
+}
